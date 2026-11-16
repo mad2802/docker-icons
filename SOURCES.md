@@ -5,6 +5,7 @@ for updates, and to make clear that none of these are mine.
 
 | Icon | File | Source |
 |---|---|---|
+| <img src="https://raw.githubusercontent.com/mad2802/docker-icons/main/docker/caddy.png" width="32"> | caddy.png | [selfhst/icons](https://raw.githubusercontent.com/selfhst/icons/main/png/caddy.png) |
 | <img src="https://raw.githubusercontent.com/mad2802/docker-icons/main/docker/cryptpad.png" width="32"> | cryptpad.png | [A75G/docker-templates](https://raw.githubusercontent.com/A75G/docker-templates/master/templates/icons/cryptpad.png) |
 | <img src="https://raw.githubusercontent.com/mad2802/docker-icons/main/docker/elasticsearch.png" width="32"> | elasticsearch.png | [FoxxMD/unraid-docker-templates](https://github.com/FoxxMD/unraid-docker-templates/raw/master/elasticsearch.png) |
 | <img src="https://raw.githubusercontent.com/mad2802/docker-icons/main/docker/forgejo.png" width="32"> | forgejo.png | [selfhosters/unRAID-CA-templates](https://raw.githubusercontent.com/selfhosters/unRAID-CA-templates/master/templates/img/forgejo.png) |

@@ -27,3 +27,6 @@ for updates, and to make clear that none of these are mine.
 | <img src="https://raw.githubusercontent.com/mad2802/docker-icons/main/docker/synapse.png" width="32"> | synapse.png | [selfhst/icons](https://raw.githubusercontent.com/selfhst/icons/main/png/synapse.png) |
 | <img src="https://raw.githubusercontent.com/mad2802/docker-icons/main/docker/valkey-logo.png" width="32"> | valkey-logo.png | [SnuK87/unraid-templates](https://raw.githubusercontent.com/SnuK87/unraid-templates/refs/heads/main/icons/valkey-logo.png) |
 | <img src="https://raw.githubusercontent.com/mad2802/docker-icons/main/docker/whatsapp.png" width="32"> | whatsapp.png | [selfhst/icons](https://raw.githubusercontent.com/selfhst/icons/main/png/whatsapp.png) |
+| <img src="https://raw.githubusercontent.com/mad2802/docker-icons/main/docker/signal.png" width="32"> | signal.png | [selfhst/icons](https://raw.githubusercontent.com/selfhst/icons/main/png/signal.png) |
+| <img src="https://raw.githubusercontent.com/mad2802/docker-icons/main/docker/telegram.png" width="32"> | telegram.png | [selfhst/icons](https://raw.githubusercontent.com/selfhst/icons/main/png/telegram.png) |
+| <img src="https://raw.githubusercontent.com/mad2802/docker-icons/main/docker/linkedin.png" width="32"> | linkedin.png | [selfhst/icons](https://raw.githubusercontent.com/selfhst/icons/main/png/linkedin.png) |

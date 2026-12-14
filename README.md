@@ -34,3 +34,8 @@ or authorship is claimed.
 
 If you own one of these logos and would like it removed,
 open an issue and I'll take it down.
+
+The `folder-*.png` icons are the exception: they are made here for
+FolderView3 folders from [Tabler Icons](https://github.com/tabler/tabler-icons)
+glyphs (MIT licence, see [LICENSE-tabler-icons](LICENSE-tabler-icons)),
+in white on a coloured rounded square.

@@ -36,6 +36,6 @@ If you own one of these logos and would like it removed,
 open an issue and I'll take it down.
 
 The `folder-*.png` icons are the exception: they are made here for
-FolderView3 folders from [Tabler Icons](https://github.com/tabler/tabler-icons)
-glyphs (MIT licence, see [LICENSE-tabler-icons](LICENSE-tabler-icons)),
+FolderView3 folders from [Phosphor Icons](https://github.com/phosphor-icons/core)
+(fill weight, MIT licence, see [LICENSE-phosphor-icons](LICENSE-phosphor-icons)),
 in colour on a transparent background.

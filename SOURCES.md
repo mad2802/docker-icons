@@ -7,6 +7,7 @@ for updates, and to make clear that none of these are mine.
 |---|---|---|
 | <img src="https://raw.githubusercontent.com/mad2802/docker-icons/main/docker/apache-tika.png" width="32"> | apache-tika.png | [selfhst/icons](https://raw.githubusercontent.com/selfhst/icons/main/png/apache-tika.png) |
 | <img src="https://raw.githubusercontent.com/mad2802/docker-icons/main/docker/caddy.png" width="32"> | caddy.png | [selfhst/icons](https://raw.githubusercontent.com/selfhst/icons/main/png/caddy.png) |
+| <img src="https://raw.githubusercontent.com/mad2802/docker-icons/main/docker/clamav.png" width="32"> | clamav.png | [selfhst/icons](https://raw.githubusercontent.com/selfhst/icons/main/png/clamav.png) |
 | <img src="https://raw.githubusercontent.com/mad2802/docker-icons/main/docker/cloudflare.png" width="32"> | cloudflare.png | [selfhst/icons](https://raw.githubusercontent.com/selfhst/icons/main/png/cloudflare.png) |
 | <img src="https://raw.githubusercontent.com/mad2802/docker-icons/main/docker/crowdsec.png" width="32"> | crowdsec.png | [selfhst/icons](https://raw.githubusercontent.com/selfhst/icons/main/png/crowdsec.png) |
 | <img src="https://raw.githubusercontent.com/mad2802/docker-icons/main/docker/cryptpad.png" width="32"> | cryptpad.png | [A75G/docker-templates](https://raw.githubusercontent.com/A75G/docker-templates/master/templates/icons/cryptpad.png) |
